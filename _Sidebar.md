@@ -17,4 +17,4 @@
   - [Error Handling](Functional-Guides#error-handling)
 - [Deployment & Configuration](Deployment-&-Configuration)
 - [Contributing](Contributing)
-- [License](License)
+- [License](https://github.com/K0lin/Resizr/blob/main/LICENSE)
